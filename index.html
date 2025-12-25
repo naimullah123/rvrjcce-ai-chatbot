@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RVRJCCE AI Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Page Title -->
+  <div class="page-title">
+    <h1>Voice Chat UI</h1>
+    <h2>RVRJCCE AI Assistant</h2>
+  </div>
+
+  <!-- Chat Card -->
+  <div class="card">
+    <div class="orb"></div>
+
+    <p id="status">
+      I am here to listen…<br>
+      Ask anything about RVRJCCE
+    </p>
+
+    <!-- Chat area -->
+    <div id="chatArea" class="chat-area"></div>
+
+    <!-- Text input -->
+    <input
+      type="text"
+      id="textInput"
+      placeholder="Type your question and press Enter…"
+    />
+
+    <!-- Controls -->
+    <div class="controls">
+      <button onclick="startListening()">🎤</button>
+      <button class="stop" onclick="stopAll()">✖</button>
+    </div>
+  </div>
+   <!-- Info Panel -->
+  <div class="info">
+    <h3>About This Assistant</h3>
+    <p>
+      This AI assistant provides official information sourced from the RVR & JC College of Engineering website for guidance purposes
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
